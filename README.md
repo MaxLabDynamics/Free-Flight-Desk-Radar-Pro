@@ -205,7 +205,7 @@ Once setup is complete, DeskRadar Pro operates automatically:
 
 DeskRadar Pro is a personal/hobbyist project. All flight data is sourced from the [OpenSky Network](https://opensky-network.org/), which is made available under the [OpenSky Network Terms of Use](https://opensky-network.org/about/terms-of-use).
 
-This DeskRadar Pro is in early development. Bugs, glitches, and compatibility issues are possible. See the license for the warranty and liability terms.
+This DeskRadar Pro is in early development. Bugs, glitches, and compatibility issues are possible. See the license(https://github.com/MaxLabDynamics/photoshop-ico-exporter/blob/main/LICENSE.md) for the warranty and liability terms.
 
 ---
 
