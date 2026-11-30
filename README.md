@@ -11,7 +11,6 @@ https://makerworld.com/en/models/2893782-flightdeskradar-pro#profileId-3233701
 ---
 
 ## 📋 Table of Contents
-- [DEVICE PIN: 1234 ]
 - [Overview](#overview)
 - [Features](#features)
 - [Hardware Requirements](#hardware-requirements)
@@ -208,3 +207,7 @@ DeskRadar Pro is a personal/hobbyist project. All flight data is sourced from th
 ---
 
 *README last updated: July 2026 · DeskRadar Pro*
+
+## Project status and responsibility
+
+This project is in early development. Bugs, glitches, and compatibility issues are possible. The project is provided as is, without warranty. To the extent permitted by law, the maintainers are not liable for losses resulting from use or inability to use it. See [the MIT license](LICENSE) for the full terms.
