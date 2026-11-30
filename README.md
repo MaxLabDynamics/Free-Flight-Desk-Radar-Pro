@@ -11,7 +11,7 @@ https://makerworld.com/en/models/2893782-flightdeskradar-pro#profileId-3233701
 ---
 
 ## 📋 Table of Contents
-- The device PIN is embedded in the firmware source code.
+- The device PIN is embedded in the firmware source code ( Line 15 const char* DEVICE_PIN =).
 - [Overview](#overview)
 - [Features](#features)
 - [Hardware Requirements](#hardware-requirements)
